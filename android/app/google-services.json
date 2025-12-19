@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "912124175558",
+    "project_id": "trader-journey-c67b5",
+    "storage_bucket": "trader-journey-c67b5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:912124175558:android:79a8b49a58e0e778a523c7",
+        "android_client_info": {
+          "package_name": "com.example.trader_jorney"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8a-tCHV13NAoBMVzhdp72sMEQJ4BEOHc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
